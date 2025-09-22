@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>என் Affiliate Links</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f4f9; text-align: center; padding: 20px; }
+    h1 { color: #333; }
+    .link-box { background: white; margin: 10px auto; padding: 15px; border-radius: 10px; width: 300px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    a { text-decoration: none; color: #0073e6; font-weight: bold; }
+    a:hover { color: #ff6600; }
+  </style>
+</head>
+<body>
+  <h1>என் Affiliate Links</h1>
+
+  <div class="link-box">
+    <a href="https://affily-2.preview.emergentagent.com/" target="_blank">Preview Link - Affily</a>
+  </div>
+
+  <!-- இங்க மேல link க்கு மேல மற்ற affiliate links இருந்தால் சேர்க்கலாம் -->
+
+</body>
+</html>
